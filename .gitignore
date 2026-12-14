@@ -1,0 +1,42 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Raw photographs and private location data
+data/raw/*
+data/metadata/*
+
+# Processed datasets
+data/processed/*
+!data/processed/.gitkeep
+
+# Trained machine learning models
+models/*
+!models/.gitkeep
+
+# Python temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+
+# Temporary files
+temp/
+tmp/
