@@ -40,3 +40,6 @@ Thumbs.db
 # Temporary files
 temp/
 tmp/
+# Private reports and contact sheets
+reports/*
+!reports/.gitkeep
