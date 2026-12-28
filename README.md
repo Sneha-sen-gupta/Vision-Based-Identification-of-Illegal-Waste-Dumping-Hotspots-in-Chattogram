@@ -94,3 +94,14 @@ streamlit run app/streamlit_app.py
 The trained model must be at `models/longer/weights/best.pt`. Coordinates are sent to OpenStreetMap for the place name lookup. Place data © OpenStreetMap contributors.
 
 See `docs/annotation_guidelines.md` for the labelling rules.
+## Project Flowchart
+
+The following flowchart illustrates the proposed workflow of the project.
+
+![Proposed Project Flowchart](Proposed_Flowchart.jpeg)
+
+## Project Proposal
+
+You can view or download the original project proposal below:
+
+[**Download Python Project Proposal (PDF)**](PythonProjectProposal.pdf)
