@@ -1,0 +1,6 @@
+﻿streamlit==1.68.0
+ultralytics==8.4.242
+pandas==3.1.2
+pydeck==0.9.4
+Pillow==13.0.0
+pillow-heif==1.9.0

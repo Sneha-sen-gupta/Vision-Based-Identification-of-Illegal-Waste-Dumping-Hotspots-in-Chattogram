@@ -29,6 +29,13 @@ data/processed/*
 models/*
 !models/.gitkeep
 
+# Include only the model required by the deployed application
+!models/longer/
+models/longer/*
+!models/longer/weights/
+models/longer/weights/*
+!models/longer/weights/best.pt
+
 # Python temporary files
 *.log
 .DS_Store
